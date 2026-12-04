@@ -1,3 +1,7 @@
 <Solution>
+  <Project Path="Arrays/Arrays.csproj" Id="574e485a-7365-4fc4-87eb-9a160e492408" />
+  <Project Path="Functions/Functions.csproj" Id="32362940-d335-47d9-a11f-364780a8cf4f" />
+  <Project Path="IfElse/IfElse.csproj" Id="4f423b32-3002-453c-9cf4-a1ea44a042cd" />
   <Project Path="JuniorConsole/VariablesAndOperations.csproj" />
+  <Project Path="Loop/Loop.csproj" Id="4d586123-38e2-40cf-a907-d7459e196d36" />
 </Solution>
